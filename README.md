@@ -26,8 +26,8 @@ answer reports exactly which tools it invoked.
                         POST /ai/ask  "Which products need reordering?"
                                      │
                                      ▼
-                        ┌─────────────────────────┐
-                        │        AI agent          │
+                        ┌───────────────────────────┐
+                        │        AI agent           │
                         │  LangGraph ReAct  ──or──  │
                         │  deterministic router     │
                         └──────────┬─────────┬──────┘
