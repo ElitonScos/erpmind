@@ -1,0 +1,6 @@
+-r requirements.txt
+pytest==8.3.3
+pytest-asyncio==0.24.0
+# Optional: RAG evaluation. Heavy dependency, install when running docs/evaluation.
+# ragas==0.1.21
+# datasets==3.0.1
