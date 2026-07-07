@@ -15,7 +15,7 @@ api  ->  services (business rules)  ->  models (persistence)
    ai (agent, tools, RAG) --- calls the same services as tools
 ```
 
-## C4 — System context
+## C4 - System context
 
 ```mermaid
 graph TD
@@ -29,7 +29,7 @@ graph TD
     erpmind -->|traces, cost, latency\n(optional)| langfuse
 ```
 
-## C4 — Containers
+## C4 - Containers
 
 ```mermaid
 graph TD
@@ -76,5 +76,5 @@ sequenceDiagram
 ```
 
 Every tool invocation is recorded in the response `actions[]`, so an operator
-can audit exactly which ERP calls the agent made — important for trust when AI
+can audit exactly which ERP calls the agent made - important for trust when AI
 acts on business data.

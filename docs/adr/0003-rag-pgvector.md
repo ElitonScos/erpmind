@@ -1,4 +1,4 @@
-# ADR 0003 — RAG over pgvector with a lexical fallback
+# ADR 0003 - RAG over pgvector with a lexical fallback
 
 ## Status
 Accepted
@@ -18,7 +18,7 @@ When no embedding model is configured, the retriever falls back to lexical
 overlap scoring so the pipeline stays functional offline and under test.
 
 ## Consequences
-- One datastore for both transactional and vector data — less operational
+- One datastore for both transactional and vector data - less operational
   surface than adding a dedicated vector database.
 - pgvector's IVFFlat scales to large corpora; for very large / high-QPS
   workloads a dedicated vector DB (Qdrant, Weaviate) could be revisited.

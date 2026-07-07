@@ -2,7 +2,7 @@
 
 Order creation is the module that ties the ERP together: it validates
 inventory, decrements stock, computes totals and automatically raises an
-invoice in the finance module — the kind of cross-module workflow the AI
+invoice in the finance module - the kind of cross-module workflow the AI
 agent orchestrates through tools.
 """
 from sqlalchemy import select

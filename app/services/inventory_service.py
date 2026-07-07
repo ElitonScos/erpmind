@@ -29,7 +29,7 @@ def get_product(session: Session, product_id: int) -> Product:
 
 
 def low_stock(session: Session, threshold: int = 10) -> list[Product]:
-    """Products at or below the reorder threshold — used by the AI agent."""
+    """Products at or below the reorder threshold - used by the AI agent."""
     stmt = select(Product).where(Product.stock <= threshold).order_by(Product.stock)
     return list(session.scalars(stmt))
 

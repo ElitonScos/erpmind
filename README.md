@@ -1,12 +1,12 @@
 # erpmind
 
-An **AI-native ERP**. Three business modules — inventory, orders and finance —
+An **AI-native ERP**. Three business modules - inventory, orders and finance -
 exposed as a REST API, plus an **AI agent** that answers natural-language
 questions by calling those modules as tools (function calling) and grounding
 policy answers in a **RAG** layer.
 
 Built to run **with or without an LLM**: set an `OPENAI_API_KEY` for full
-LangGraph reasoning, or run it offline in deterministic mode — the API, the demo
+LangGraph reasoning, or run it offline in deterministic mode - the API, the demo
 and the test suite work either way.
 
 ---

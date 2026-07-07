@@ -1,4 +1,4 @@
-"""erpmind — an AI-native ERP.
+"""erpmind - an AI-native ERP.
 
 FastAPI application wiring the ERP modules (inventory, orders, finance) and the
 AI agent endpoint, with domain errors mapped to HTTP responses.

@@ -34,6 +34,6 @@ def mark_paid(session: Session, invoice_id: int) -> Invoice:
 
 
 def receivables_total(session: Session) -> float:
-    """Sum of all open (unpaid) invoices — a common ERP/AI question."""
+    """Sum of all open (unpaid) invoices - a common ERP/AI question."""
     open_invoices = list_invoices(session, status="open")
     return float(sum(inv.amount for inv in open_invoices))

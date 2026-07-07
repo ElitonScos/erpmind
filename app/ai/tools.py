@@ -72,7 +72,7 @@ TOOLS: list[Tool] = [
     ),
     Tool(
         name="receivables_total",
-        description="Total value of open (unpaid) invoices — accounts receivable.",
+        description="Total value of open (unpaid) invoices - accounts receivable.",
         func=_receivables_total,
         parameters={"type": "object", "properties": {}},
     ),

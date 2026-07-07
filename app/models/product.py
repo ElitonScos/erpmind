@@ -1,4 +1,4 @@
-"""Inventory module — Product ORM model."""
+"""Inventory module - Product ORM model."""
 from sqlalchemy import Integer, Numeric, String
 from sqlalchemy.orm import Mapped, mapped_column
 

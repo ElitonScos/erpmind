@@ -1,4 +1,4 @@
-"""Sales module — Order and OrderItem ORM models."""
+"""Sales module - Order and OrderItem ORM models."""
 from __future__ import annotations
 
 from sqlalchemy import ForeignKey, Integer, Numeric, String

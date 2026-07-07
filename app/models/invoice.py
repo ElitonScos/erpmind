@@ -1,4 +1,4 @@
-"""Finance module — Invoice ORM model (accounts receivable)."""
+"""Finance module - Invoice ORM model (accounts receivable)."""
 from sqlalchemy import ForeignKey, Integer, Numeric, String
 from sqlalchemy.orm import Mapped, mapped_column
 
