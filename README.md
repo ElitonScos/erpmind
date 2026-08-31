@@ -9,6 +9,9 @@ Built to run **with or without an LLM**: set an `OPENAI_API_KEY` for full
 LangGraph reasoning, or run it offline in deterministic mode - the API, the demo
 and the test suite work either way.
 
+A companion React, TypeScript and Vite frontend lives at
+[erpmind-web](https://github.com/ElitonScos/erpmind-web).
+
 ---
 
 ## Why
@@ -92,6 +95,7 @@ API docs at http://localhost:8000/docs
 python -m venv .venv && source .venv/Scripts/activate   # or bin/activate on *nix
 pip install -r requirements.txt
 export DATABASE_URL="sqlite:///erpmind.db"              # or a Postgres URL
+export ALLOWED_ORIGINS="http://localhost:5173"          # frontend origin, defaults to *
 uvicorn app.main:app --reload
 ```
 

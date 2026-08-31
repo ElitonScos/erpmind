@@ -3,9 +3,11 @@
 FastAPI application wiring the ERP modules (inventory, orders, finance) and the
 AI agent endpoint, with domain errors mapped to HTTP responses.
 """
+import os
 from contextlib import asynccontextmanager
 
 from fastapi import FastAPI, Request
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
 from app.api import ai, finance, inventory, orders
@@ -29,6 +31,16 @@ app = FastAPI(
     version="0.1.0",
     description="AI-native ERP: inventory, orders and finance with an LLM agent.",
     lifespan=lifespan,
+)
+
+_allowed_origins = os.getenv("ALLOWED_ORIGINS", "*").split(",")
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=_allowed_origins,
+    allow_credentials=False,
+    allow_methods=["*"],
+    allow_headers=["*"],
 )
 
 app.include_router(inventory.router)
